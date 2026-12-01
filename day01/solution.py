@@ -1,22 +1,17 @@
 def p1():
-    num = 50
-    res = 0
+    res = 1
+    table = {}
     with open("input.txt") as f:
         for line in f:
-            prefix, suffix = line[0], line[1:]
-            if prefix == "L":
-                num -= int(suffix)
-            else:
-                num += int(suffix)
-            while num > 99:
-                num -= 100
-                print(num)
-            while num < 0:
-                num += 100
-                print(num)
-            if num == 0:
-                res += 1
+            num = int(line.strip())
+            temp = table.get(num, 0)
+            table[num] = temp + 1
+
+    sortedTable = sorted(table, key=table.get, reverse=True)[:3]
+    for x in sortedTable:
+        res *= x
     print(res)
+    return res
 
 
 def p2():
@@ -45,4 +40,5 @@ def p2():
     print(f"{res}")
 
 
-p2()
+# assert p1() == 186276
+p1()

@@ -1,1 +1,0 @@
-rustc Solution.rs && Solution
