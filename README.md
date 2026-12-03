@@ -1,18 +1,14 @@
-# Advent Of Code 2025 Solutions
+# Advent Of Code 2026 Solutions
 
-this year i'm trying out rust, simply because of increased market need, plus it seems fun
-
-# Requirements
-
-Rust
+this year i'm focusing on finising AoC, that's why i'll use Python
 
 # Table of finished days
 
 | Nr. Day | Part 1 Finished | Part 2 Finished |
 | ------- | --------------- | --------------- |
-| 1       | Yes             | Yes             |
-| 2       | Yes             | Yes             |
-| 3       | No              | No              |
+| 1       | Yes             | No              |
+| 2       | Yes             | No              |
+| 3       | Yes             | No              |
 | 4       | No              | No              |
 | 5       | No              | No              |
 | 6       | No              | No              |
