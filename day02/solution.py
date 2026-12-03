@@ -1,6 +1,6 @@
 def p1():
     waypoints = "roygbv"
-    charToInt = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b':4, 'v':5}
+    charToInt = {char: index for index, char in enumerate(waypoints)}
     with open("input.txt") as f:
         for l in f:
             currentPosition = 0
