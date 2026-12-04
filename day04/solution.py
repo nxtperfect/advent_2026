@@ -1,7 +1,4 @@
-#!/usr/bin/env python3
-
-
-def p1v2():
+def p1():
     positions = set()
     maxLength = 0
     with open("input.txt") as f:
@@ -23,5 +20,4 @@ def p1v2():
     print(res)
     return res
 
-
-p1v2()
+p1()
